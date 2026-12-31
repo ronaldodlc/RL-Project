@@ -20,5 +20,4 @@
 
 ## Contenido generado
 - La mayor parte del contenido que se ha generado a partir de los archivos .py de las carpeta source y que se utiliza también en algunos de estos archivos, se encuentra en el siguiente drive (solo accesible con cuentas de la Universitat de Barcelona) :
-  
-- [OneDrive](https://ubarcelona-my.sharepoint.com/:f:/g/personal/rortizca16_alumnes_ub_edu/cgpmTD05vUF4QbhhmN3DWZeGEgUDxAANzmMSepvc9gyhJVEgew)
+  - [OneDrive](https://ubarcelona-my.sharepoint.com/:f:/g/personal/rortizca16_alumnes_ub_edu/cgpmTD05vUF4QbhhmN3DWZeGEgUDxAANzmMSepvc9gyhJVEgew)
