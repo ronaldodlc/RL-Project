@@ -45,11 +45,6 @@ class ModelInterpolator:
         results = [] 
         for seed in range(max_seed):
             g_result = optimize.differential_evolution(self.loss, args=(x, cdf), bounds = bounds, seed=seed)
-            l_result = optimize.minimize(self.loss, g_result.x, args=(x, cdf), method='L-BFGS-B', bounds=bounds)
-            if g_result.fun > l_result.fun:
-                results.append(l_result)
-            else:
-                results.append(g_result)
         best = min(results, key=lambda r: r.fun)
         r_value, r_ratio, r_beta1, r_beta2 = best.x
         return r_value, r_ratio, r_beta1, r_beta2
@@ -126,11 +121,6 @@ class MultiClassModelInterpolator:
         results = [] 
         for seed in range(max_seed):
             g_result = optimize.differential_evolution(self.loss, args=(x, cdf), bounds = bounds, seed=seed)
-            l_result = optimize.minimize(self.loss, g_result.x, args=(x, cdf), method='L-BFGS-B', bounds=bounds)
-            if g_result.fun > l_result.fun:
-                results.append(l_result)
-            else:
-                results.append(g_result)
         best = min(results, key=lambda r: r.fun)
         r_value, r_ratio, r_beta1, r_beta2 = best.x
         return r_value, r_ratio, r_beta1, r_beta2
