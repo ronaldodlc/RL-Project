@@ -44,7 +44,7 @@ class ModelInterpolator:
                   (min(self.r_beta2), max(self.r_beta2))]
         results = [] 
         for seed in range(max_seed):
-            g_result = optimize.differential_evolution(self.loss, args=(x, cdf), bounds = bounds, seed=seed)
+            results.append(optimize.differential_evolution(self.loss, args=(x, cdf), bounds = bounds, seed=seed))
         best = min(results, key=lambda r: r.fun)
         r_value, r_ratio, r_beta1, r_beta2 = best.x
         return r_value, r_ratio, r_beta1, r_beta2
@@ -120,7 +120,7 @@ class MultiClassModelInterpolator:
                   (min(self.r_beta2), max(self.r_beta2))]
         results = [] 
         for seed in range(max_seed):
-            g_result = optimize.differential_evolution(self.loss, args=(x, cdf), bounds = bounds, seed=seed)
+            results.append(optimize.differential_evolution(self.loss, args=(x, cdf), bounds = bounds, seed=seed))
         best = min(results, key=lambda r: r.fun)
         r_value, r_ratio, r_beta1, r_beta2 = best.x
         return r_value, r_ratio, r_beta1, r_beta2
